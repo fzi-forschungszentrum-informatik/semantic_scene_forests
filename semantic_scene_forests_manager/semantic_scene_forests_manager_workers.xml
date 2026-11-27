@@ -34,4 +34,8 @@
          base_class_type="semantic_scene_forests_manager::IWorker">
     <description>Deletes concepts that have no edges, on a fixed interval.</description>
   </class>
+  <class type="semantic_scene_forests_manager::StaleObjectPruningWorker"
+         base_class_type="semantic_scene_forests_manager::IWorker">
+    <description>Deletes objects of configured classes not observed within max_age_seconds.</description>
+  </class>
 </library>
